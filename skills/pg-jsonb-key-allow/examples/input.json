@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "sku",
+    "qty",
+    "color"
+  ],
+  "used": [
+    "sku",
+    "qty"
+  ]
+}
